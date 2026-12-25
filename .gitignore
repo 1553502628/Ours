@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+save_weights/
+data/
+*.pth
+*.pt
+.env
+.venv/
+.idea/
